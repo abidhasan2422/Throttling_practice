@@ -120,6 +120,10 @@ STATIC_URL = 'static/'
 REST_FRAMEWORK={
     'DEFAULT_THROTTLE_RATES':{
         'anon':'2/day',
-        'user':'5/hour'
+        'user':'5/hour',
+        'jack':'3/minute',
+        'viewstu':'5/hour',
+        'modifystu':'10/hour'
+
     }
 }
